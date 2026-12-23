@@ -28,3 +28,13 @@
 #     Слов: 0
 
 # Решение
+phrase = input("Фраза: ")
+count = 0
+i = 0
+while i < len(phrase):
+    if phrase[i] == " ":
+        count += 1
+    i += 1
+if phrase != "":
+    count += 1
+print(f"Слов: {count}")

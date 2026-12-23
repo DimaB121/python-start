@@ -32,3 +32,8 @@
 #   [9, 7, 5, 3]
 
 # Решение
+revenue = []
+for i in range(7):
+    revenue.append(int(input()))
+result = revenue[::2]
+print(result)

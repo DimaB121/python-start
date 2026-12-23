@@ -48,3 +48,14 @@
 #     Попытки закончились
 
 # Решение
+for attempt in range(1, 6):
+    guess = int(input("Ваша догадка: "))
+    if guess < 37:
+        print("Больше")
+    elif guess > 37:
+        print("Меньше")
+    else:
+        print(f"Угадано с попытки {attempt}")
+        break
+else:
+    print("Попытки закончились")

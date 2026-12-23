@@ -34,3 +34,11 @@
 #   Пятёрок: 0
 
 # Решение
+n = int(input())
+fives = []
+for i in range(n):
+    mark = int(input())
+    is_five = mark == 5
+    fives.append(is_five)
+count = sum(fives)
+print(f"Пятёрок: {count}")

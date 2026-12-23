@@ -32,3 +32,8 @@
 #   Всего шагов: 0
 
 # Решение
+total = 0
+for i in range(7):
+    steps = int(input())
+    total += steps
+print(f"Всего шагов: {total}")

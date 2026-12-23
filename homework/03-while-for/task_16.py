@@ -34,3 +34,12 @@
 #     Не совершенное
 
 # Решение
+number = int(input("Натуральное число: "))
+total = 0
+for d in range(1, number):
+    if number % d == 0:
+        total += d
+if total == number:
+    print("Совершенное")
+else:
+    print("Не совершенное")

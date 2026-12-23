@@ -49,3 +49,17 @@
 #     Допущен: False
 
 # Решение
+attendance = int(input("Введите посещаемость, %: "))
+laboratory_sessions = int(input("Сдано лабораторных: "))
+debt = int(input("Долг по оплате: "))
+attendance_percent = attendance >= 75
+lab_sessions = laboratory_sessions >= 8
+monetary_debt = debt <= 0
+admittance = attendance >= 75 and laboratory_sessions >= 8  and debt <= 0
+print("Посещаемость, %:", attendance)
+print("Сдано лабораторных:", laboratory_sessions)
+print("Долг по оплате, руб.", debt)
+print("Посещаемость:", attendance_percent)
+print("Лабораторные:", lab_sessions)
+print("Нет долга:", monetary_debt)
+print("Допущен:", admittance)

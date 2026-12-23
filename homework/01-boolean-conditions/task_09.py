@@ -41,3 +41,10 @@
 #     True
 
 # Решение
+
+price_01 = int(input("Цена первого товара: "))
+price_02 = int(input("Цена второго товара: "))
+coupon = (price_01 + price_02) > 1000
+print("Цена первого товара, руб.:", price_01)
+print("Цена второго товара, руб.:", price_02)
+print(coupon)

@@ -43,3 +43,12 @@
 #   ['а', 'в']
 
 # Решение
+n = int(input())
+journal = []
+for i in range(n):
+    journal.append(input())
+first = int(input())
+last = int(input())
+start = first - 1
+del journal[start:last]
+print(journal)

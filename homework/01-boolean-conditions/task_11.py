@@ -49,3 +49,11 @@
 #     False
 
 # Решение
+cashbox_01 = input("Открата касса 1? (да/нет): ")
+cashbox_02 = input("Открата касса 2? (да/нет): ")
+cashbox_03 = input("Открата касса 3? (да/нет): ")
+cashbox_open = (cashbox_01 != "да" and cashbox_02 == "да" and cashbox_03 != "да") or (cashbox_01 == "да" and cashbox_02 != "да" and cashbox_03 != "да") or (cashbox_01 != "да" and cashbox_02 != "да" and cashbox_03 == "да")
+print("Касса 1 открыта (да/нет):", cashbox_01)
+print("Касса 2 открыта (да/нет):", cashbox_02)
+print("Касса 3 открыта (да/нет):", cashbox_03)
+print(cashbox_open)

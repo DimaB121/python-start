@@ -26,3 +26,10 @@
 #   
 
 # Решение
+n = int(input())
+line = ""
+for number in range(2, n + 1, 2):
+    if line != "":
+        line += " "
+    line += str(number)
+print(line)

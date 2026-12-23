@@ -20,3 +20,7 @@
 #   [1, 1041, 1042, 1043]
 
 # Решение
+queue = [1041, 1042, 1043]
+order = int(input())
+queue.insert(0, order)
+print(queue)

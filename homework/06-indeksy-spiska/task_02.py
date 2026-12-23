@@ -32,3 +32,9 @@
 #   3: 5
 
 # Решение
+values = []
+for i in range(4):
+    values.append(int(input()))
+for i in range(len(values)):
+    value = values[i]
+    print(f"{i}: {value}")

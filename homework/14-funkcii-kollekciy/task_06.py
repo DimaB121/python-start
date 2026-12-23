@@ -27,3 +27,10 @@
 #   Депо
 
 # Решение
+n = int(input())
+stops = []
+for i in range(n):
+    stops.append(input())
+back = reversed(stops)
+print(*stops, sep=" - ")
+print(*back, sep=" - ")

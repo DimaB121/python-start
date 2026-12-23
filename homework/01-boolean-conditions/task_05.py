@@ -31,3 +31,14 @@
 #     Сессия закрыта: False
 
 # Решение
+
+points_01 = int(input("Полученно баллов за первый экзамен: "))
+points_02 = int(input("Полученно баллов за второй экзамен: "))
+points_03 = int(input("Полученно баллов за третий экзамен: "))
+exams_passed = (points_01 >= 40) + (points_02 >= 40) + (points_03 >= 40)
+session_closed = exams_passed == 3
+print("Балл за первый экзамен:",points_01)
+print("Балл за второй экзамен:",points_02)
+print("Балл за третий экзамен:",points_03)
+print("Сдано экзаменов:",exams_passed)
+print("Сессия закрыта:",session_closed)

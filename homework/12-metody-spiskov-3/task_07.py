@@ -35,3 +35,21 @@
 #   a == b: False
 
 # Решение
+n = int(input())
+a = []
+for i in range(n):
+    a.append(int(input()))
+number = int(input())
+b = a.copy()
+c = a
+equal = a == b
+same_b = a is b
+same_c = a is c
+print(f"a == b: {equal}")
+print(f"a is b: {same_b}")
+print(f"a is c: {same_c}")
+c.append(number)
+print(f"a: {a}")
+print(f"b: {b}")
+equal = a == b
+print(f"a == b: {equal}")

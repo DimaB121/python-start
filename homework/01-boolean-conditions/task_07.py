@@ -28,3 +28,8 @@
 #     False
 
 # Решение
+
+bottle = int(input("Количество бутылок: "))
+shares = bottle % 6 == 0 and bottle % 4 == 0
+print("Количество бутылок:", bottle)
+print (shares)

@@ -32,3 +32,9 @@
 #   
 
 # Решение
+n = int(input())
+names = []
+for i in range(n):
+    names.append(input())
+for number, name in enumerate(names, start=1):
+    print(f"{number}. {name}")

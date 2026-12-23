@@ -43,3 +43,14 @@
 #     К оплате: 170 руб.
 
 # Решение
+subscription = input("Подписка есть (да/нет): ")
+minutes = int(input("Длительность поездки, мин: "))
+
+if subscription == "да" and minutes <= 30:
+    print("Поездка входит в подписку")
+else:
+    if subscription == "да":
+        price = (minutes - 30) * 5
+    else:
+        price = 50 + minutes * 8
+    print(f"К оплате: {price} руб.")

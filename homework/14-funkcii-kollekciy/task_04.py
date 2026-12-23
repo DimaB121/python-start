@@ -32,3 +32,14 @@
 #   Жары не было
 
 # Решение
+n = int(input())
+days = []
+for i in range(n):
+    temp = int(input())
+    hot = temp > 30
+    days.append(hot)
+was_hot = any(days)
+if was_hot:
+    print("Жара была")
+else:
+    print("Жары не было")

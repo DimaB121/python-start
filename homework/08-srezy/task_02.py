@@ -30,3 +30,8 @@
 #   [1, 1]
 
 # Решение
+values = []
+for i in range(6):
+    values.append(int(input()))
+last = values[-2:]
+print(last)

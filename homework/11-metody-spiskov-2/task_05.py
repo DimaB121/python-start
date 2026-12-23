@@ -24,3 +24,12 @@
 #   []
 
 # Решение
+cart = []
+while True:
+    name = input()
+    if name == "конец":
+        break
+    cart.append(name)
+print(cart)
+cart.clear()
+print(cart)

@@ -32,3 +32,12 @@
 #   Товаров: 1
 
 # Решение
+goods = []
+while True:
+    name = input()
+    if name == "хватит":
+        break
+    goods.append(name)
+count = len(goods)
+print(goods)
+print(f"Товаров: {count}")
